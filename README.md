@@ -1,16 +1,14 @@
-## Hi there 👋
+## Привет, я Тимофей 👋
 
-<!--
-**yuknww/yuknww** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Python backend-разработчик из Смоленска. Пишу на Python с 2024 года — делаю Telegram-боты, 
+backend-сервисы и REST API.
 
-Here are some ideas to get you started:
+**Стек:**
+`Python` `Flask` `FastAPI` `PostgreSQL` `SQLite` `SQLAlchemy` `Docker` `Pytest` `Git` `Redis`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Из реального:**
+- Серия Telegram-ботов для регистрации на мероприятия — оплата СБП, QR-билеты, 500+ пользователей
+- Backend-сервис (клон Twitter) с CI/CD, покрытием тестами ~95%
+- Бот с NL→SQL через LLM для аналитики по видео
+
+📬 i@tskachkov.ru | tg: @yuknww | Открыт к офферам
