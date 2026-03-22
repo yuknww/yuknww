@@ -11,4 +11,4 @@ backend-сервисы и REST API.
 - Backend-сервис (клон Twitter) с CI/CD, покрытием тестами ~95%
 - Бот с NL→SQL через LLM для аналитики по видео
 
-📬 i@tskachkov.ru | tg: @yuknww | Открыт к офферам
+📬 i@tskachkov.ru | tg: @yuknww
