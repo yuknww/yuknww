@@ -1,7 +1,7 @@
 ## Привет, я Тимофей 👋
 
 Fullstack-разработчик с фокусом на Python, TypeScript/Vue и AI-автоматизацию.
-С марта 2026 работаю в [vision-air.ru](https://vision-air.ru) — закрываю задачи end-to-end: от архитектуры бэкенда, интеграций и LLM-агентов до фронтенда, админки и SEO.
+С марта 2026 работаю в интернет магазине - закрываю задачи end-to-end: от архитектуры бэкенда, интеграций и LLM-агентов до фронтенда, админки и SEO.
 
 **Стек:**
 `Python` `FastAPI` `Flask` `PostgreSQL` `SQLAlchemy` `Redis` `TypeScript` `Vue` `Docker` `GitLab CI/CD` `GitHub Actions` `LLM / AI-агенты` `aiogram`
